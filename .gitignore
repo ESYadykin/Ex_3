@@ -1,0 +1,6 @@
+tmp/
+img/.DS_Store
+img/Thumbs.db
+img/*.png_backup
+*.html_old
+*.DS_Store
